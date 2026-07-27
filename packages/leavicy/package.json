@@ -27,7 +27,7 @@
   "dependencies": {
     "@repo/database": "workspace:*",
     "@repo/ui": "workspace:*",
-    "lucide-react": "^1.21.0"
+    "lucide-react": "^1.27.0"
   },
   "peerDependencies": {
     "next": "^16.2.9",
@@ -36,8 +36,8 @@
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
     "@types/react": "^19.2.17",
-    "next": "16.2.9",
-    "react": "^19.2.7",
+    "next": "16.2.12",
+    "react": "^19.2.8",
     "typescript": "^6.0.3"
   }
 }
