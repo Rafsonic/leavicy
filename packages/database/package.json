@@ -31,9 +31,9 @@
   },
   "dependencies": {
     "@repo/email": "workspace:*",
-    "@simplewebauthn/server": "^13.3.1",
-    "@supabase/ssr": "0.12.0",
-    "@supabase/supabase-js": "^2.108.2",
+    "@simplewebauthn/server": "^13.3.2",
+    "@supabase/ssr": "0.12.4",
+    "@supabase/supabase-js": "^2.112.2",
     "server-only": "^0.0.1"
   },
   "peerDependencies": {
@@ -43,11 +43,11 @@
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
     "@repo/vitest-config": "workspace:*",
-    "@types/node": "^26.0.0",
-    "@types/react": "^19.2.17",
-    "next": "16.2.9",
-    "react": "^19.2.7",
+    "@types/node": "^26.1.2",
+    "@types/react": "^19.2.18",
+    "next": "16.3.0",
+    "react": "^19.2.8",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.9"
+    "vitest": "^4.1.10"
   }
 }
